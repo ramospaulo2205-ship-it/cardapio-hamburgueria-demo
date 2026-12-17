@@ -131,12 +131,26 @@ main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
+    "photo photo"
     "tag   tag"
     "name  price"
     "desc  desc";
   column-gap: var(--space-md);
   row-gap: var(--space-xs);
   align-items: end;
+  overflow: hidden;
+}
+
+.signature__photo {
+  grid-area: photo;
+  display: block;
+  width: calc(100% + 2 * var(--space-lg));
+  max-width: none;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 70vh;
+  object-fit: cover;
+  margin: calc(-1 * var(--space-xl)) calc(-1 * var(--space-lg)) var(--space-lg);
 }
 
 .signature__tag {
@@ -315,12 +329,32 @@ main {
   color: var(--color-ink-muted);
 }
 
+.foot__note a { color: inherit; }
+
 /* ---------- telas maiores ---------- */
 
 @media (min-width: 56rem) {
   .masthead { padding-top: var(--space-4xl); }
   .items { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-2xl); }
-  .signature { padding: var(--space-2xl); }
+  .signature {
+    padding: var(--space-2xl);
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 26rem);
+    grid-template-areas:
+      "tag   tag   photo"
+      "name  price photo"
+      "desc  desc  photo";
+    grid-template-rows: minmax(0, 1fr) auto auto;
+    column-gap: var(--space-xl);
+    min-height: 32rem;
+  }
+  .signature__photo {
+    width: calc(100% + var(--space-2xl));
+    height: calc(100% + 2 * var(--space-2xl));
+    max-height: none;
+    aspect-ratio: auto;
+    align-self: stretch;
+    margin: calc(-1 * var(--space-2xl)) calc(-1 * var(--space-2xl)) calc(-1 * var(--space-2xl)) 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -339,7 +373,7 @@ main {
     font-size: 10pt;
   }
 
-  .catnav, .foot__order { display: none; }
+  .catnav, .foot__order, .signature__photo { display: none; }
 
   .masthead { padding: 0 0 4mm; }
   .masthead__kicker, .masthead__lede { color: var(--color-print-ink); }

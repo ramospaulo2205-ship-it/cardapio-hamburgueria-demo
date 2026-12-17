@@ -27,3 +27,4 @@ python3 -m http.server 8741
 - `style.css` — layout de tela e de impressão
 
 Fontes: Big Shoulders Display e Archivo (Google Fonts).
+Foto ilustrativa: amirali mirhashemian / Unsplash (https://unsplash.com/photos/j-MPEwH9LM4), Unsplash License.
