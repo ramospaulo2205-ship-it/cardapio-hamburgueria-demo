@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brasa 41 · Cardápio (demonstração)</title>
+  <meta name="description" content="Demonstração de cardápio digital premium para hamburgueria. Marca, itens e preços fictícios.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Big+Shoulders+Display:wght@700;900&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="masthead__kicker">Hambúrguer na brasa</p>
+    <h1 class="brand">Brasa<span class="brand__num">41</span></h1>
+    <p class="masthead__lede">Carne moída na casa, pão de fermentação natural e fogo de carvão. Escolha o seu.</p>
+  </header>
+
+  <nav class="catnav" aria-label="Categorias do cardápio">
+    <ul>
+      <li><a href="#da-casa">Da casa</a></li>
+      <li><a href="#burgers">Burgers</a></li>
+      <li><a href="#acompanhamentos">Acompanhamentos</a></li>
+      <li><a href="#bebidas">Bebidas</a></li>
+      <li><a href="#sobremesas">Sobremesas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="signature" id="da-casa" aria-labelledby="sig-title">
+      <p class="signature__tag">O da casa</p>
+      <h2 class="signature__name" id="sig-title">Brasa Dupla</h2>
+      <p class="signature__desc">Dois blends de 120 g selados na brasa, cheddar inglês derretido, cebola caramelizada na cachaça, picles da casa e maionese defumada no pão brioche.</p>
+      <p class="signature__price"><span class="cur">R$</span>46</p>
+    </section>
+
+    <section class="menu" id="burgers" aria-labelledby="h-burgers">
+      <h2 class="menu__title" id="h-burgers">Burgers</h2>
+      <ul class="items">
+        <li class="item">
+          <h3 class="item__name">Clássico</h3>
+          <p class="item__price"><span class="cur">R$</span>32</p>
+          <p class="item__desc">Blend 160 g, queijo prato, alface, tomate, cebola roxa e molho da casa.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Bacon Fogo</h3>
+          <p class="item__price"><span class="cur">R$</span>39</p>
+          <p class="item__desc">Blend 160 g, bacon em lâminas grossas, cheddar e barbecue de rapadura.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Smash Duplo</h3>
+          <p class="item__price"><span class="cur">R$</span>36</p>
+          <p class="item__desc">Dois smash de 80 g com crosta, americano derretido e cebola na chapa.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Pimenta <span class="flag">picante</span></h3>
+          <p class="item__price"><span class="cur">R$</span>38</p>
+          <p class="item__desc">Blend 160 g, pepper jack, jalapeño fresco e maionese de chipotle.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Costela</h3>
+          <p class="item__price"><span class="cur">R$</span>44</p>
+          <p class="item__desc">Costela desfiada de 8 horas, queijo coalho na brasa e vinagrete.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Horta <span class="flag">vegetariano</span></h3>
+          <p class="item__price"><span class="cur">R$</span>34</p>
+          <p class="item__desc">Hambúrguer de grão-de-bico e cogumelos, muçarela de búfala e pesto.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu" id="acompanhamentos" aria-labelledby="h-acomp">
+      <h2 class="menu__title" id="h-acomp">Acompanhamentos</h2>
+      <ul class="items">
+        <li class="item">
+          <h3 class="item__name">Fritas rústicas</h3>
+          <p class="item__price"><span class="cur">R$</span>18</p>
+          <p class="item__desc">Batata com casca, alecrim e sal grosso. Porção para dois.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Fritas com cheddar e bacon</h3>
+          <p class="item__price"><span class="cur">R$</span>26</p>
+          <p class="item__desc">A rústica, coberta com cheddar cremoso e bacon crocante.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Onion rings</h3>
+          <p class="item__price"><span class="cur">R$</span>22</p>
+          <p class="item__desc">Anéis de cebola empanados na cerveja, com maionese defumada.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Mandioca na brasa</h3>
+          <p class="item__price"><span class="cur">R$</span>20</p>
+          <p class="item__desc">Cozida, tostada no carvão e finalizada com manteiga de garrafa.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu" id="bebidas" aria-labelledby="h-bebidas">
+      <h2 class="menu__title" id="h-bebidas">Bebidas</h2>
+      <ul class="items items--compact">
+        <li class="item">
+          <h3 class="item__name">Refrigerante lata</h3>
+          <p class="item__price"><span class="cur">R$</span>7</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Limonada da casa</h3>
+          <p class="item__price"><span class="cur">R$</span>12</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Chope artesanal 400 ml</h3>
+          <p class="item__price"><span class="cur">R$</span>19</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Água com ou sem gás</h3>
+          <p class="item__price"><span class="cur">R$</span>6</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu" id="sobremesas" aria-labelledby="h-sobremesas">
+      <h2 class="menu__title" id="h-sobremesas">Sobremesas</h2>
+      <ul class="items">
+        <li class="item">
+          <h3 class="item__name">Brownie na brasa</h3>
+          <p class="item__price"><span class="cur">R$</span>22</p>
+          <p class="item__desc">Brownie aquecido no carvão com sorvete de creme e calda de doce de leite.</p>
+        </li>
+        <li class="item">
+          <h3 class="item__name">Milkshake</h3>
+          <p class="item__price"><span class="cur">R$</span>24</p>
+          <p class="item__desc">Chocolate, morango ou doce de leite. 400 ml.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__order">
+      <p class="foot__call">Bateu a fome?</p>
+      <a class="btn" href="#nota-demo">Pedir pelo WhatsApp</a>
+      <button class="btn btn--ghost" type="button" id="print">Ver versão para imprimir</button>
+    </div>
+    <p class="foot__note" id="nota-demo">Demonstração de cardápio. Marca, itens, preços e contato são fictícios. Na versão da sua hamburgueria, este botão abre a conversa no WhatsApp com o pedido.</p>
+  </footer>
+
+  <script>
+    document.getElementById('print').addEventListener('click', function () { window.print(); });
+  </script>
+</body>
+</html>
